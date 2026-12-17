@@ -1,0 +1,115 @@
+{
+  "username": "himansa20",
+  "headerName": "Himansa",
+  "role": "AI Engineer who builds intelligent systems that solve real world problems.",
+  "location": "Padukka, Sri Lanka",
+  "avatar": "avatar.png",
+  "about": [
+    {
+      "message": "building an AI-powered ticketing support system for customer care",
+      "date": "today"
+    },
+    {
+      "message": "exploring LLMs and AI-driven medical triage systems",
+      "date": "this week"
+    },
+    {
+      "message": "Smart ERP system",
+      "date": "last month"
+    },
+    {
+      "message": "init: Intern",
+      "date": "2025"
+    }
+  ],
+  "stack": [
+    { "name": "Python", "icon": "python" },
+    { "name": "TensorFlow", "icon": "tensorflow" },
+    { "name": "PyTorch", "icon": "pytorch" },
+    { "name": "Scikit-learn", "icon": "scikitlearn" },
+    { "name": "LangChain", "icon": "langchain" },
+    { "name": "OpenAI API", "icon": "openai" },
+    { "name": "Hugging Face", "icon": "huggingface" },
+    { "name": "FastAPI", "icon": "fastapi" },
+    { "name": "Node.js", "icon": "nodedotjs" },
+    { "name": "React", "icon": "react" },
+    { "name": "TypeScript", "icon": "typescript" },
+    { "name": "PostgreSQL", "icon": "postgresql" },
+    { "name": "MongoDB", "icon": "mongodb" },
+    { "name": "Docker", "icon": "docker" },
+    { "name": "Git", "icon": "git" },
+    { "name": "GitHub", "icon": "github" }
+  ],
+  "projects": [
+    {
+      "name": "Triage",
+      "url": "https://github.com/Himansa20/Triage",
+      "description": "AI-powered customer support ticket management and intelligent routing platform.",
+      "language": "Java",
+      "tags": ["AI", "Routing", "Support"]
+    },
+    {
+      "name": "ERP-System-ADBMS",
+      "url": "https://github.com/Himansa20/ERP-System-ADBMS",
+      "description": "Enterprise resource planning system built for advanced database management.",
+      "language": "Java",
+      "tags": ["ERP", "Database", "Backend"]
+    },
+    {
+      "name": "CitySafe",
+      "url": "https://github.com/Himansa20/CitySafe",
+      "description": "Smart city safety and incident reporting web application.",
+      "language": "TypeScript",
+      "tags": ["TypeScript", "Safety", "Web"]
+    },
+    {
+      "name": "GiftByDeesh_react",
+      "url": "https://github.com/Himansa20/GiftByDeesh_react",
+      "description": "Modern e-commerce storefront and landing page built with React.",
+      "language": "JavaScript",
+      "tags": ["React", "E-commerce", "UI"]
+    }
+  ],
+  "links": [
+    {
+      "label": "GitHub",
+      "handle": "@himansa20",
+      "url": "https://github.com/himansa20",
+      "icon": "github"
+    },
+    {
+      "label": "LinkedIn",
+      "handle": "thathsara-himansa",
+      "url": "https://www.linkedin.com/in/thathsara-himansa",
+      "icon": "linkedin"
+    },
+    {
+      "label": "Instagram",
+      "handle": "@himansa_m",
+      "url": "https://www.instagram.com/himansa_m",
+      "icon": "instagram"
+    },
+    {
+      "label": "Email",
+      "handle": "thmudunkotuwa@gmail.com",
+      "url": "mailto:thmudunkotuwa@gmail.com",
+      "icon": "gmail"
+    }
+  ],
+  "colors": {
+    "light": {
+      "card": "#FBF3EC",
+      "border": "#EAD3CC",
+      "text": "#1E0B0C",
+      "secondary": "#7A5E5A",
+      "squares": ["#F1E2DD", "#F7C6BF", "#F08A80", "#E1141A", "#9A0B10"]
+    },
+    "dark": {
+      "card": "#140A0B",
+      "border": "#2E1A1C",
+      "text": "#FBF3EC",
+      "secondary": "#A98F8B",
+      "squares": ["#24100F", "#5A0D12", "#9A1218", "#E1141A", "#FF5A5E"]
+    }
+  }
+}
