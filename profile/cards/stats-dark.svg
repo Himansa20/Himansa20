@@ -55,8 +55,7 @@
   
       <rect x="28" y="24" width="12" height="12" rx="2.5" fill="#E1141A"/>
       <text x="48" y="35" font-size="15" font-weight="700" fill="#FBF3EC">GITHUB STATS</text>
-      <rect x="498" y="20" width="104" height="22" rx="4" fill="#24100F" stroke="#2E1A1C" stroke-width="1"/>
-       <text x="550" y="35" font-size="11" font-weight="700" fill="#A98F8B" text-anchor="middle">Sample data</text>
+      
       <line x1="36" y1="262" x2="594" y2="262" stroke="#2E1A1C" stroke-width="1"/>
       
         <rect class="sq block" x="56" y="244" width="46" height="14" rx="3" fill="#5A0D12" style="animation-delay:0.00s"/>
@@ -66,8 +65,7 @@
         <rect class="sq block" x="56" y="172" width="46" height="14" rx="3" fill="#9A1218" style="animation-delay:0.28s"/>
         <rect class="sq block" x="56" y="154" width="46" height="14" rx="3" fill="#E1141A" style="animation-delay:0.35s"/>
         <rect class="sq block" x="56" y="136" width="46" height="14" rx="3" fill="#E1141A" style="animation-delay:0.42s"/>
-        <rect class="sq block" x="56" y="118" width="46" height="14" rx="3" fill="#E1141A" style="animation-delay:0.49s"/>
-        <text class="stat-num" x="79" y="108" font-size="16" font-weight="700" fill="#FBF3EC" text-anchor="middle" style="animation-delay:0.66s">412</text>
+        <text class="stat-num" x="79" y="126" font-size="16" font-weight="700" fill="#FBF3EC" text-anchor="middle" style="animation-delay:0.59s">112</text>
         <text x="79" y="286" font-size="13" font-weight="400" fill="#A98F8B" text-anchor="middle">Commits</text>
       
 
@@ -76,7 +74,7 @@
         <rect class="sq block" x="160" y="208" width="46" height="14" rx="3" fill="#5A0D12" style="animation-delay:0.28s"/>
         <rect class="sq block" x="160" y="190" width="46" height="14" rx="3" fill="#9A1218" style="animation-delay:0.35s"/>
         <rect class="sq block" x="160" y="172" width="46" height="14" rx="3" fill="#9A1218" style="animation-delay:0.42s"/>
-        <text class="stat-num" x="183" y="162" font-size="16" font-weight="700" fill="#FBF3EC" text-anchor="middle" style="animation-delay:0.59s">28</text>
+        <text class="stat-num" x="183" y="162" font-size="16" font-weight="700" fill="#FBF3EC" text-anchor="middle" style="animation-delay:0.59s">41</text>
         <text x="183" y="286" font-size="13" font-weight="400" fill="#A98F8B" text-anchor="middle">PRs</text>
       
 
@@ -84,15 +82,14 @@
         <rect class="sq block" x="264" y="226" width="46" height="14" rx="3" fill="#5A0D12" style="animation-delay:0.35s"/>
         <rect class="sq block" x="264" y="208" width="46" height="14" rx="3" fill="#5A0D12" style="animation-delay:0.42s"/>
         <rect class="sq block" x="264" y="190" width="46" height="14" rx="3" fill="#9A1218" style="animation-delay:0.49s"/>
-        <text class="stat-num" x="287" y="180" font-size="16" font-weight="700" fill="#FBF3EC" text-anchor="middle" style="animation-delay:0.66s">19</text>
+        <text class="stat-num" x="287" y="180" font-size="16" font-weight="700" fill="#FBF3EC" text-anchor="middle" style="animation-delay:0.66s">17</text>
         <text x="287" y="286" font-size="13" font-weight="400" fill="#A98F8B" text-anchor="middle">Issues</text>
       
 
         <rect class="sq block" x="368" y="244" width="46" height="14" rx="3" fill="#5A0D12" style="animation-delay:0.42s"/>
         <rect class="sq block" x="368" y="226" width="46" height="14" rx="3" fill="#5A0D12" style="animation-delay:0.49s"/>
         <rect class="sq block" x="368" y="208" width="46" height="14" rx="3" fill="#5A0D12" style="animation-delay:0.56s"/>
-        <rect class="sq block" x="368" y="190" width="46" height="14" rx="3" fill="#9A1218" style="animation-delay:0.63s"/>
-        <text class="stat-num" x="391" y="180" font-size="16" font-weight="700" fill="#FBF3EC" text-anchor="middle" style="animation-delay:0.80s">14</text>
+        <text class="stat-num" x="391" y="198" font-size="16" font-weight="700" fill="#FBF3EC" text-anchor="middle" style="animation-delay:0.73s">6</text>
         <text x="391" y="286" font-size="13" font-weight="400" fill="#A98F8B" text-anchor="middle">Stars</text>
       
 
