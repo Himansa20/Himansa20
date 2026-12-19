@@ -24,21 +24,21 @@
   ],
   "stack": [
     { "name": "Python", "icon": "python" },
+    { "name": "JavaScript", "icon": "javascript" },
+    { "name": "Java", "icon": "java" },
+    { "name": "C#", "icon": "csharp" },
+    { "name": "ASP.NET", "icon": "dotnet" },
+    { "name": "TypeScript", "icon": "typescript" },
     { "name": "TensorFlow", "icon": "tensorflow" },
     { "name": "PyTorch", "icon": "pytorch" },
     { "name": "Scikit-learn", "icon": "scikitlearn" },
+    { "name": "Pandas", "icon": "pandas" },
     { "name": "LangChain", "icon": "langchain" },
     { "name": "OpenAI API", "icon": "openai" },
     { "name": "Hugging Face", "icon": "huggingface" },
     { "name": "FastAPI", "icon": "fastapi" },
-    { "name": "Node.js", "icon": "nodedotjs" },
-    { "name": "React", "icon": "react" },
-    { "name": "TypeScript", "icon": "typescript" },
     { "name": "PostgreSQL", "icon": "postgresql" },
-    { "name": "MongoDB", "icon": "mongodb" },
-    { "name": "Docker", "icon": "docker" },
-    { "name": "Git", "icon": "git" },
-    { "name": "GitHub", "icon": "github" }
+    { "name": "Docker", "icon": "docker" }
   ],
   "projects": [
     {
