@@ -20,6 +20,23 @@ const CUSTOM_LINE_ICONS = {
       <line x1="4.6" y1="7.7" x2="8.7" y2="10.1"/>
     </g>
   `,
+  java: `
+    <g fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
+      <path d="M5 11h11v4a4 4 0 0 1-4 4H9a4 4 0 0 1-4-4z"/>
+      <path d="M16 12h1.5a2.5 2.5 0 0 1 0 5H16"/>
+      <path d="M8 4c-1 1.3 1 2 0 3.5M12 4c-1 1.3 1 2 0 3.5"/>
+      <line x1="4" y1="21" x2="17" y2="21"/>
+    </g>
+  `,
+  csharp: `
+    <g fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
+      <path d="M12 2.5l8.2 4.75v9.5L12 21.5l-8.2-4.75v-9.5z"/>
+      <line x1="10" y1="8.5" x2="9" y2="15.5"/>
+      <line x1="14.5" y1="8.5" x2="13.5" y2="15.5"/>
+      <line x1="7.8" y1="10.8" x2="16.3" y2="10.8"/>
+      <line x1="7.5" y1="13.3" x2="16" y2="13.3"/>
+    </g>
+  `,
   linkedin: `
     <g fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
       <rect x="3" y="3" width="18" height="18" rx="4"/>

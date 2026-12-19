@@ -65,7 +65,7 @@ function formatDateShort(dateStr) {
   return d.toLocaleDateString('en-US', { month: 'short', day: 'numeric', timeZone: 'UTC' });
 }
 
-async function wrapSvg({ width, height, label, theme, fontText, extraCss, body }) {
+async function wrapSvg({ width, height, label, theme, fontText, extraCss = '', body }) {
   const fontCss = await buildFontFaceCss(fontText);
   return `<?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" width="${width}" height="${height}" viewBox="0 0 ${width} ${height}" role="img" aria-label="${esc(label)}">
@@ -336,16 +336,37 @@ export async function renderStackCard(config, theme) {
       const y = startY + r * (tileH + gap);
       const iconSvg = getIconSvg(item.icon, theme.squares[3], 28);
 
+      // Outer <g> holds the position (static attribute). The inner <g class="tile">
+      // is the one that animates, so CSS transforms never overwrite the position.
+      const delay = (idx * 0.09).toFixed(2);
       return `
       <g transform="translate(${x}, ${y})">
-        <rect x="0" y="0" width="${tileW}" height="${tileH}" rx="10" fill="${theme.squares[0]}" stroke="${theme.border}" stroke-width="1"/>
-        <g transform="translate(${(tileW - 28) / 2}, 14)">
-          ${iconSvg}
+        <g class="tile" style="animation-delay:${delay}s">
+          <rect x="0" y="0" width="${tileW}" height="${tileH}" rx="10" fill="${theme.squares[0]}" stroke="${theme.border}" stroke-width="1"/>
+          <g transform="translate(${(tileW - 28) / 2}, 14)">
+            ${iconSvg}
+          </g>
+          <text x="${tileW / 2}" y="66" font-size="13" font-weight="700" fill="${theme.text}" text-anchor="middle">${esc(item.name)}</text>
         </g>
-        <text x="${tileW / 2}" y="66" font-size="13" font-weight="700" fill="${theme.text}" text-anchor="middle">${esc(item.name)}</text>
       </g>`;
     })
     .join('\n');
+
+  const extraCss = `
+    @keyframes tileFlip {
+      0%   { opacity: 0; transform: scaleY(0); }
+      6%   { opacity: 1; transform: scaleY(1.06); }
+      9%   { opacity: 1; transform: scaleY(1); }
+      86%  { opacity: 1; transform: scaleY(1); }
+      93%  { opacity: 0; transform: scaleY(0); }
+      100% { opacity: 0; transform: scaleY(0); }
+    }
+    .tile {
+      transform-box: fill-box;
+      transform-origin: center;
+      animation: tileFlip 12s ease-out infinite both;
+    }
+  `;
 
   const fontText = 'TECH STACK ' + items.map((i) => i.name).join(' ');
 
@@ -355,6 +376,7 @@ export async function renderStackCard(config, theme) {
     label: 'Tech Stack',
     theme,
     fontText,
+    extraCss,
     body: `
       <rect x="32" y="24" width="12" height="12" rx="2.5" fill="${theme.squares[3]}"/>
       <text x="54" y="35" font-size="15" font-weight="700" fill="${theme.text}">TECH STACK</text>
