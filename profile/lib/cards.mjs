@@ -314,7 +314,7 @@ export async function renderAboutCard(config, theme) {
 }
 
 /**
- * 3. Stack Card (1280 x 270) - 8 square tiles per row, flipping in one by one
+ * 3. Stack Card (1280 x 270) - 8 square tiles per row
  */
 export async function renderStackCard(config, theme) {
   const width = 1280;
@@ -334,11 +334,10 @@ export async function renderStackCard(config, theme) {
       const c = idx % cols;
       const x = startX + c * (tileW + gap);
       const y = startY + r * (tileH + gap);
-      const delay = (idx * 0.09).toFixed(2);
       const iconSvg = getIconSvg(item.icon, theme.squares[3], 28);
 
       return `
-      <g class="sq tile" transform="translate(${x}, ${y})" style="animation-delay:${delay}s">
+      <g transform="translate(${x}, ${y})">
         <rect x="0" y="0" width="${tileW}" height="${tileH}" rx="10" fill="${theme.squares[0]}" stroke="${theme.border}" stroke-width="1"/>
         <g transform="translate(${(tileW - 28) / 2}, 14)">
           ${iconSvg}
@@ -348,20 +347,6 @@ export async function renderStackCard(config, theme) {
     })
     .join('\n');
 
-  const extraCss = `
-    @keyframes tileFlip {
-      0% { opacity: 0; transform: scaleX(0.08) scaleY(0.85); }
-      7% { opacity: 1; transform: scaleX(1.04) scaleY(1); }
-      11% { opacity: 1; transform: scaleX(1) scaleY(1); }
-      86% { opacity: 1; transform: scaleX(1) scaleY(1); }
-      93% { opacity: 0; transform: scaleX(0.1) scaleY(0.85); }
-      100% { opacity: 0; transform: scaleX(0.08) scaleY(0.85); }
-    }
-    .tile {
-      animation: tileFlip 12s ease-out infinite;
-    }
-  `;
-
   const fontText = 'TECH STACK ' + items.map((i) => i.name).join(' ');
 
   return wrapSvg({
@@ -370,7 +355,6 @@ export async function renderStackCard(config, theme) {
     label: 'Tech Stack',
     theme,
     fontText,
-    extraCss,
     body: `
       <rect x="32" y="24" width="12" height="12" rx="2.5" fill="${theme.squares[3]}"/>
       <text x="54" y="35" font-size="15" font-weight="700" fill="${theme.text}">TECH STACK</text>
