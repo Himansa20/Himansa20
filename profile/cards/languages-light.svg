@@ -87,9 +87,9 @@
       <rect class="sq lang-sq" x="216" y="108" width="19" height="19" rx="3.5" fill="#9A0B10" style="animation-delay:0.504s"/>
       <rect class="sq lang-sq" x="239" y="108" width="19" height="19" rx="3.5" fill="#9A0B10" style="animation-delay:0.522s"/>
       <rect class="sq lang-sq" x="32" y="131" width="19" height="19" rx="3.5" fill="#9A0B10" style="animation-delay:0.540s"/>
-      <rect class="sq lang-sq" x="55" y="131" width="19" height="19" rx="3.5" fill="#9A0B10" style="animation-delay:0.558s"/>
-      <rect class="sq lang-sq" x="78" y="131" width="19" height="19" rx="3.5" fill="#9A0B10" style="animation-delay:0.576s"/>
-      <rect class="sq lang-sq" x="101" y="131" width="19" height="19" rx="3.5" fill="#9A0B10" style="animation-delay:0.594s"/>
+      <rect class="sq lang-sq" x="55" y="131" width="19" height="19" rx="3.5" fill="#E1141A" style="animation-delay:0.558s"/>
+      <rect class="sq lang-sq" x="78" y="131" width="19" height="19" rx="3.5" fill="#E1141A" style="animation-delay:0.576s"/>
+      <rect class="sq lang-sq" x="101" y="131" width="19" height="19" rx="3.5" fill="#E1141A" style="animation-delay:0.594s"/>
       <rect class="sq lang-sq" x="124" y="131" width="19" height="19" rx="3.5" fill="#E1141A" style="animation-delay:0.612s"/>
       <rect class="sq lang-sq" x="147" y="131" width="19" height="19" rx="3.5" fill="#E1141A" style="animation-delay:0.630s"/>
       <rect class="sq lang-sq" x="170" y="131" width="19" height="19" rx="3.5" fill="#E1141A" style="animation-delay:0.648s"/>
@@ -115,9 +115,9 @@
       <rect class="sq lang-sq" x="170" y="177" width="19" height="19" rx="3.5" fill="#E1141A" style="animation-delay:1.008s"/>
       <rect class="sq lang-sq" x="193" y="177" width="19" height="19" rx="3.5" fill="#E1141A" style="animation-delay:1.026s"/>
       <rect class="sq lang-sq" x="216" y="177" width="19" height="19" rx="3.5" fill="#E1141A" style="animation-delay:1.044s"/>
-      <rect class="sq lang-sq" x="239" y="177" width="19" height="19" rx="3.5" fill="#F08A80" style="animation-delay:1.062s"/>
-      <rect class="sq lang-sq" x="32" y="200" width="19" height="19" rx="3.5" fill="#F08A80" style="animation-delay:1.080s"/>
-      <rect class="sq lang-sq" x="55" y="200" width="19" height="19" rx="3.5" fill="#F08A80" style="animation-delay:1.098s"/>
+      <rect class="sq lang-sq" x="239" y="177" width="19" height="19" rx="3.5" fill="#E1141A" style="animation-delay:1.062s"/>
+      <rect class="sq lang-sq" x="32" y="200" width="19" height="19" rx="3.5" fill="#E1141A" style="animation-delay:1.080s"/>
+      <rect class="sq lang-sq" x="55" y="200" width="19" height="19" rx="3.5" fill="#E1141A" style="animation-delay:1.098s"/>
       <rect class="sq lang-sq" x="78" y="200" width="19" height="19" rx="3.5" fill="#F08A80" style="animation-delay:1.116s"/>
       <rect class="sq lang-sq" x="101" y="200" width="19" height="19" rx="3.5" fill="#F08A80" style="animation-delay:1.134s"/>
       <rect class="sq lang-sq" x="124" y="200" width="19" height="19" rx="3.5" fill="#F08A80" style="animation-delay:1.152s"/>
@@ -140,13 +140,13 @@
       <rect class="sq lang-sq" x="55" y="246" width="19" height="19" rx="3.5" fill="#F08A80" style="animation-delay:1.458s"/>
       <rect class="sq lang-sq" x="78" y="246" width="19" height="19" rx="3.5" fill="#F08A80" style="animation-delay:1.476s"/>
       <rect class="sq lang-sq" x="101" y="246" width="19" height="19" rx="3.5" fill="#F08A80" style="animation-delay:1.494s"/>
-      <rect class="sq lang-sq" x="124" y="246" width="19" height="19" rx="3.5" fill="#F7C6BF" style="animation-delay:1.512s"/>
+      <rect class="sq lang-sq" x="124" y="246" width="19" height="19" rx="3.5" fill="#F08A80" style="animation-delay:1.512s"/>
       <rect class="sq lang-sq" x="147" y="246" width="19" height="19" rx="3.5" fill="#F7C6BF" style="animation-delay:1.530s"/>
       <rect class="sq lang-sq" x="170" y="246" width="19" height="19" rx="3.5" fill="#F7C6BF" style="animation-delay:1.548s"/>
       <rect class="sq lang-sq" x="193" y="246" width="19" height="19" rx="3.5" fill="#F7C6BF" style="animation-delay:1.566s"/>
       <rect class="sq lang-sq" x="216" y="246" width="19" height="19" rx="3.5" fill="#F7C6BF" style="animation-delay:1.584s"/>
       <rect class="sq lang-sq" x="239" y="246" width="19" height="19" rx="3.5" fill="#F7C6BF" style="animation-delay:1.602s"/>
-      <rect class="sq lang-sq" x="32" y="269" width="19" height="19" rx="3.5" fill="#7A5E5A" style="animation-delay:1.620s"/>
+      <rect class="sq lang-sq" x="32" y="269" width="19" height="19" rx="3.5" fill="#F7C6BF" style="animation-delay:1.620s"/>
       <rect class="sq lang-sq" x="55" y="269" width="19" height="19" rx="3.5" fill="#7A5E5A" style="animation-delay:1.638s"/>
       <rect class="sq lang-sq" x="78" y="269" width="19" height="19" rx="3.5" fill="#7A5E5A" style="animation-delay:1.656s"/>
       <rect class="sq lang-sq" x="101" y="269" width="19" height="19" rx="3.5" fill="#7A5E5A" style="animation-delay:1.674s"/>
@@ -159,20 +159,20 @@
       
       <g class="legend-row" style="animation-delay:0.30s">
         <rect x="292" y="70" width="16" height="16" rx="3.5" fill="#9A0B10"/>
-        <text x="318" y="83" font-size="14" font-weight="700" fill="#1E0B0C">TypeScript</text>
-        <text x="594" y="83" font-size="14" font-weight="400" fill="#7A5E5A" text-anchor="end">34%</text>
+        <text x="318" y="83" font-size="14" font-weight="700" fill="#1E0B0C">Java</text>
+        <text x="594" y="83" font-size="14" font-weight="400" fill="#7A5E5A" text-anchor="end">31%</text>
       </g>
 
       <g class="legend-row" style="animation-delay:0.45s">
         <rect x="292" y="112" width="16" height="16" rx="3.5" fill="#E1141A"/>
-        <text x="318" y="125" font-size="14" font-weight="700" fill="#1E0B0C">Java</text>
-        <text x="594" y="125" font-size="14" font-weight="400" fill="#7A5E5A" text-anchor="end">25%</text>
+        <text x="318" y="125" font-size="14" font-weight="700" fill="#1E0B0C">TypeScript</text>
+        <text x="594" y="125" font-size="14" font-weight="400" fill="#7A5E5A" text-anchor="end">31%</text>
       </g>
 
       <g class="legend-row" style="animation-delay:0.60s">
         <rect x="292" y="154" width="16" height="16" rx="3.5" fill="#F08A80"/>
         <text x="318" y="167" font-size="14" font-weight="700" fill="#1E0B0C">JavaScript</text>
-        <text x="594" y="167" font-size="14" font-weight="400" fill="#7A5E5A" text-anchor="end">25%</text>
+        <text x="594" y="167" font-size="14" font-weight="400" fill="#7A5E5A" text-anchor="end">23%</text>
       </g>
 
       <g class="legend-row" style="animation-delay:0.75s">
@@ -184,7 +184,7 @@
       <g class="legend-row" style="animation-delay:0.90s">
         <rect x="292" y="238" width="16" height="16" rx="3.5" fill="#7A5E5A"/>
         <text x="318" y="251" font-size="14" font-weight="700" fill="#1E0B0C">Other</text>
-        <text x="594" y="251" font-size="14" font-weight="400" fill="#7A5E5A" text-anchor="end">10%</text>
+        <text x="594" y="251" font-size="14" font-weight="400" fill="#7A5E5A" text-anchor="end">9%</text>
       </g>
     
 </svg>
